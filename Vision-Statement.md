@@ -1,3 +1,3 @@
-For the KU community who want to conduct surveys and polls open to the community, and who may wish to specify starting/ending dates for the survey or poll, our product is an easy to use web application that provides ability to submit a choice on poll items, and view or modify one’s choice any time during the polling period.
+For KU community who want to conduct surveys and polls open to the community. The KU Polls is a friendly and easy to use web application that provide input for making decisions, planning events, and learning others’ preferences and ideas during the poll period. Unlike other web application that have limitations or unwanted features.
 
-Our product has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
+Our product has a simple procedure for KU community who want to creating an online poll or survey, and allows everyone to see the results of a poll or survey after the end of the date.
