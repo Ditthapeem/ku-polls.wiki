@@ -3,4 +3,6 @@ Welcome to the ku-polls wiki. These pages are primary objective for give an info
 
 If you are looking for vision statement please visit our [[Vision Statement]] page and for those who want to know the requirement of KU Poll project you can visit our [[Requirements]] page.  
 
-[[Iteration 1 plan]]
+
+Iteration plans
+ - [[Iteration 1 plan]]
