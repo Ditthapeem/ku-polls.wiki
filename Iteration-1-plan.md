@@ -1,5 +1,5 @@
 ## Goal
-A web application that can displays poll question and allow user to select question, vote and see the result after submit a vote.
+A web application that can displays a list of poll question and allow user to select question, vote and see the result after submit a vote.
 
 
 ## Features
