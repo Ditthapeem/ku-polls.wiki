@@ -12,6 +12,6 @@ A web application that can displays a list of poll question and allow user to se
 
 ## Acceptance Criteria
 
-1. All features have been implement.
-2.
-3.
+1. All features in application are working correctly.
+2. Web application can run and display all available polls.
+3. Web application can pass all unit test.
