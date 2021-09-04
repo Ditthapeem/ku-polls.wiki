@@ -6,7 +6,7 @@ A web application that can displays a list of poll question and allow user to se
 
 1. Displays list of active polls.
 2. User can choose any question in the polls list and see their choice.
-3. A question has their time period to answer question.
+3. Poll will be shown after the publication date.
 4. User can submit a vote for any question. 
 5. User can see the result after submit a vote.
 
