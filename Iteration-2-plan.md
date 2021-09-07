@@ -8,7 +8,8 @@ Improve the appearance of the voting results page and also improve navigation th
 4. User will redirect to the polls index page and show an error message when voting is not allowed.
 
 # Acceptance Criteria
-1. There are ending date for every question and users can't vote or visit after ending date.
-2. Show voting result in table.
-3. User can vote when voting is allowed.
+1. There are ending dates for every question and users can't vote or visit after the ending date.
+2. Show voting results in a table.
+3. Users can vote when voting is allowed.
+4. Web applications can pass all unit test.
 
