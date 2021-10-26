@@ -1,9 +1,5 @@
 # Goal
-* Add user to KU Polls so a user can log in with username and password.
-* User can log out.
-* A new user can create his own account in KU Polls.
-* Require login in order to vote.
-* Modify the domain model so that each user has only 1 vote per question.
+Apply the authentication to KU Poll now new user can create their own account and the polls can be voted only for those who log in only but everyone can still see the vote result even user doesn't log in. Every user can log in and log out at any time. Each account can vote for each poll only one time to prevent spamming.
 
 # Features
 1. Web applications have a register and login page.
