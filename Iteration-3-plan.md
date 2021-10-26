@@ -15,5 +15,5 @@
 1. Web applications can pass all unit tests.
 2. Register page and login page working correctly.
 3. Users can log in and log out.
-4. Those who now log in can not vote but can see the result.
+4. Those who do not log in can not vote the poll but they still can see the result.
 
